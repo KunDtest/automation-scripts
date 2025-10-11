@@ -1,0 +1,12 @@
+2024-01-25 18:56:54,645 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="445713005e0464845ce5fd7b05216103")>
+2024-01-25 18:56:54,647 INFO [admin] [page_login.py page_login_email_pwd_not_rule 109] - [page_login]:正在执行登录操作，用户名：706952306@q.com，密码：DK3492947989dk#，预期结果：The email or passowrd you entered incorrect
+2024-01-25 18:56:54,648 INFO [admin] [page_login.py page_input_email 13] - [page_login]:对('id', 'email')元素 输入用户名706952306@q.com操作
+2024-01-25 18:56:54,648 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('id', 'email')元素
+2024-01-25 18:56:54,649 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('id', 'email')元素，默认定位超时时间为：30
+2024-01-25 18:56:54,667 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('id', 'email')元素执行清空操作
+2024-01-25 18:56:54,725 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('id', 'email')元素输入内容
+2024-01-25 18:56:54,896 INFO [admin] [page_login.py page_input_pwd 18] - [page_login]:对('id', 'password')元素 输入密码DK3492947989dk#操作
+2024-01-25 18:56:54,897 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('id', 'password')元素
+2024-01-25 18:56:54,897 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('id', 'password')元素，默认定位超时时间为：30
+2024-01-25 18:56:54,905 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('id', 'password')元素执行清空操作
+2024-01-25 18:56:54,917 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('id', 'password')元素输入内容

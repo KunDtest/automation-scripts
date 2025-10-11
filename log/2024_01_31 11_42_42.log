@@ -1,0 +1,5 @@
+2024-01-31 11:50:23,675 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="943b90fa9a0585066810238bc217b37c")>
+2024-01-31 11:50:23,679 INFO [admin] [page_trade.py page_trade_usdc_to_one 90] - [page_trade]：正在执行创建usdc提现操作，2FA：123456
+2024-01-31 11:50:23,679 INFO [admin] [page_trade.py page_click_trade_select_crypto 20] - [page_trade]：执行('xpath', '//*[@id="rc_select_0"]')元素点击操作
+2024-01-31 11:50:23,679 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="rc_select_0"]')元素执行点击事件
+2024-01-31 11:50:23,679 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="rc_select_0"]')元素，默认定位超时时间为：30

@@ -1,0 +1,5 @@
+2024-01-25 17:20:32,018 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('id', 'password')元素执行清空操作
+2024-01-25 17:20:32,038 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('id', 'password')元素输入内容
+2024-01-25 17:20:32,131 INFO [admin] [page_login.py page_click_login_sign_in 23] - [page_login]:执行('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素点击操作
+2024-01-25 17:20:32,131 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素执行点击事件
+2024-01-25 17:20:32,133 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素，默认定位超时时间为：30

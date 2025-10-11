@@ -1,0 +1,2 @@
+2024-01-25 17:24:06,014 INFO [admin] [base_Page.py base_get_text 42] - [base]:正在获取('xpath', '//*[@id="password_help"]/div')元素文本值
+2024-01-25 17:24:06,014 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="password_help"]/div')元素，默认定位超时时间为：30

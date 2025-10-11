@@ -1,0 +1,6 @@
+2024-01-29 14:56:42,630 INFO [admin] [page_invoice.py page_click_invoice_payer_contact 123] - [page_invoice]：执行('xpath', '//div[@title="Contact"]')元素点击操作
+2024-01-29 14:56:42,632 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//div[@title="Contact"]')元素执行点击事件
+2024-01-29 14:56:42,633 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//div[@title="Contact"]')元素，默认定位超时时间为：30
+2024-01-29 14:56:42,676 INFO [admin] [page_invoice.py page_click_invoice_create_email 136] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素点击操作
+2024-01-29 14:56:42,677 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素执行点击事件
+2024-01-29 14:56:42,677 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素，默认定位超时时间为：30

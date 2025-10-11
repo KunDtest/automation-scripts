@@ -1,0 +1,1 @@
+{"uuid": "b91fcd3f-32bf-4797-b02a-8fbed3c721b2", "children": ["54760c6d-13e1-40d6-aa71-7b679baf45bf"], "befores": [{"name": "fixture_yield", "status": "passed", "start": 1706673067305, "stop": 1706673073794}], "afters": [{"name": "fixture_yield::0", "status": "passed", "start": 1706673073816, "stop": 1706673075929}], "start": 1706673067305, "stop": 1706673075929}

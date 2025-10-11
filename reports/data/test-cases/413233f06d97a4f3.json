@@ -1,0 +1,103 @@
+{
+  "uid" : "413233f06d97a4f3",
+  "name" : "test003_home_add_contact",
+  "fullName" : "test_03_home.TestHome#test003_home_add_contact",
+  "historyId" : "94d95990d3a999a8994dfe795026f0a5",
+  "time" : {
+    "start" : 1706673073794,
+    "stop" : 1706673073816,
+    "duration" : 22
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "fixture_yield",
+    "time" : {
+      "start" : 1706673067305,
+      "stop" : 1706673073794,
+      "duration" : 6489
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "96fa246a907236f2",
+      "name" : "log",
+      "source" : "96fa246a907236f2.txt",
+      "type" : "text/plain",
+      "size" : 8262
+    } ],
+    "parameters" : [ ],
+    "attachmentsCount" : 1,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true,
+    "stepsCount" : 0
+  },
+  "afterStages" : [ {
+    "name" : "fixture_yield::0",
+    "time" : {
+      "start" : 1706673073816,
+      "stop" : 1706673075929,
+      "duration" : 2113
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false,
+    "stepsCount" : 0
+  } ],
+  "labels" : [ {
+    "name" : "suite",
+    "value" : "test_03_home"
+  }, {
+    "name" : "subSuite",
+    "value" : "TestHome"
+  }, {
+    "name" : "host",
+    "value" : "DESKTOP-41L5D7K"
+  }, {
+    "name" : "thread",
+    "value" : "3296-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "test_03_home"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ ],
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "413233f06d97a4f3.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,5 @@
+2024-01-29 14:24:39,031 INFO [admin] [page_invoice.py page_input_invoice_body 146] - [page_invoice]：对('xpath', '//*[@id="msg"]')元素 输入备注测试invoicec创建操作
+2024-01-29 14:24:39,031 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="msg"]')元素
+2024-01-29 14:24:39,031 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="msg"]')元素，默认定位超时时间为：30
+2024-01-29 14:24:39,037 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="msg"]')元素执行清空操作
+2024-01-29 14:24:39,046 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="msg"]')元素输入内容

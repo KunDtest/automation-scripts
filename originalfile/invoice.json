@@ -1,0 +1,19 @@
+{
+  "invoice_search_001":{"noto":"JQHDG00000586","expectRes":"JQHDG00000586"},
+  "invoice_search_002":{"noto":"JQHDG","expectRes":"JQHDG"},
+  "invoice_search_003":{"noto":"00000586","expectRes":"00000586"},
+  "invoice_search_004":{"noto":"jqhdg00000586","expectRes":"JQHDG00000586"},
+  "invoice_search_005":{"noto":"%JQHDG00000586","expectRes":"JQHDG00000586"},
+  "invoice_search_006":{"noto":"JQHDG00000586%","expectRes":"JQHDG00000586"},
+  "invoice_search_007":{"noto":"%%JQHDG00000586","expectRes":"JQHDG00000586"},
+  "invoice_search_008":{"noto":"JQHDG00010586m","expectRes":"No data"},
+  "invoice_search_009":{"noto":"MoFa","expectRes":"95"},
+  "invoice_search_0010":{"noto":"Mo","expectRes":"95"},
+  "invoice_search_0011":{"noto":"Fa","expectRes":"95"},
+  "invoice_search_0012":{"noto":"mOfA","expectRes":"95"},
+  "invoice_search_0013":{"noto":"%MoFa","expectRes":"95"},
+  "invoice_search_0014":{"noto":"MoFa%","expectRes":"95"},
+  "invoice_search_0015":{"noto":"%%MoFa","expectRes":"95"},
+  "invoice_search_0016":{"noto":"%MAFa","expectRes":"No data"},
+  "invoice_search_0017":{"noto":" ","expectRes":"367"}
+}

@@ -1,0 +1,4 @@
+2024-01-30 11:03:11,604 INFO [admin] [page_invoice.py page_clear_invoice_quantity 53] - [page_invoice]:对('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素进行清空操作
+2024-01-30 11:03:11,609 INFO [admin] [base_Page.py base_clear 29] - [base]:正在获取：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素
+2024-01-30 11:03:11,609 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素，默认定位超时时间为：30
+2024-01-30 11:03:11,620 INFO [admin] [base_Page.py base_clear 32] - [base]:正在对：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素执行清空操作

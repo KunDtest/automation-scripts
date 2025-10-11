@@ -1,0 +1,134 @@
+from base.get_driver import GetDriver
+from page.page_login import PageLogin
+from public.Public_getCase import ExcelUtil
+import pytest
+from selenium import webdriver
+import time
+from selenium.webdriver.common.by import By
+import logging
+
+class Case(object):
+    def __init__(self):
+        pass
+    def get_case(self):
+        """
+        获取数据
+        得到有用的数据，并且使数据以邮箱地址、密码、预期结果定位、预期结果的顺序返回
+        """
+        sheet = "Login"
+        file = ExcelUtil(sheet_name=sheet)
+        data = file.get_data()
+
+        # 得到所需要数据的索引，然后根据索引获取相应顺序的数据
+        email_index = data[0].index("邮箱地址")
+        password_index = data[0].index("密码")
+        expected_element_index = data[0].index("预期结果定位")
+        excepted_index = data[0].index("预期结果")
+
+        data_length = data.__len__()
+        all_case = []
+        #去除header行，和其他无用的数据
+        for i in range(1,data_length):
+            case = []
+            case.append(data[i][email_index])
+            case.append(data[i][password_index])
+            case.append(data[i][expected_element_index])
+            case.append(data[i][excepted_index])
+            all_case.append(case)
+        return all_case
+print(Case().get_case())
+class Login(object):
+    def __init__(self,driver):
+        self.driver = driver
+
+    def login(self,email,password):
+        """登录步骤"""
+        # 邮箱地址、密码、单击登录按钮操作
+        time.sleep(1)
+        if email != None:
+            email_element = self.driver.find_element(By.ID,'email')
+            email_element.send_keys(email)
+        time.sleep(1)
+
+        if password != None:
+            password_element = self.driver.find_element(By.ID,'password')
+            password_element.send_keys(password)
+        time.sleep(1)
+        login_btn = self.driver.find_element(By.CSS_SELECTOR,'#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')
+        login_btn.click()
+
+    def login_assert(self,assert_type,assert_message):
+        """登录断言"""
+        time.sleep(1)
+        if assert_type == 'email error':
+            email_message = self.driver.find_element(By.CSS_SELECTOR,'#email_help > div').text
+            assert email_message == assert_message
+        elif assert_type == 'password error':
+            password_message = self.driver.find_element(By.CSS_SELECTOR,'#password_help > div').text
+            assert password_message == assert_message
+        elif assert_type in ['login success']:
+            login_message = self.driver.find_element(By.CSS_SELECTOR,'#__next > div > div > main > div > div > div > h1').text
+            assert login_message == assert_message
+        else:
+            print("输入的断言类型不正确")
+
+
+class TestLogin:
+    @pytest.fixture()
+    def fixture_yield(self,):
+        # 以下四行优化
+        # self.driver = webdriver.Chrome()
+        # self.driver.get(page.URL)
+        # self.driver.maximize_window()
+        # self.driver.implicitly_wait(3)
+        self.driver = GetDriver().get_driver()
+        self.login = PageLogin(self.driver)
+
+        yield
+        # 以下单行优化
+        # self.driver.quit()
+        GetDriver().quit_driver()
+
+    case = Case().get_case()
+
+    @pytest.mark.parametrize(case)
+    def test001_login(self,fixture_yield,email,pwd,):
+        self.login.page_login(email,pwd)
+        assert
+
+
+
+
+
+
+
+@ddt
+class TestLogin(unittest.TestCase):
+    """测试登录"""
+    def setUp(self):
+        option = webdriver.ChromeOptions()
+        option.add_experimental_option("detach", True)
+        self.driver = webdriver.Chrome()
+        url = 'https://w3p-web.vercel.app/account/login'
+        self.driver.implicitly_wait(20)
+        self.driver.implicitly_wait(6)
+        self.driver.maximize_window()
+        self.driver.get(url=url)
+
+    def tearDown(self):
+        self.driver.quit()
+
+    case = Case().get_case()
+
+    @data(*case)
+    @unpack
+    def test_login(self,email,password,assert_type,assert_message):
+        login = Login(driver=self.driver)
+        login.login(email=email,password=password)
+        login.login_assert(assert_type=assert_type,assert_message=assert_message)
+
+
+if __name__ == '__main__':
+    pytest.main()
+
+

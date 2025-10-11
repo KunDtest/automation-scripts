@@ -1,0 +1,10 @@
+2024-01-25 17:06:02,063 INFO [admin] [page_login.py page_input_pwd 18] - [page_login]:对('id', 'password')元素 输入密码DK3492947989dk#操作
+2024-01-25 17:06:02,064 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('id', 'password')元素
+2024-01-25 17:06:02,064 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('id', 'password')元素，默认定位超时时间为：30
+2024-01-25 17:06:02,070 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('id', 'password')元素执行清空操作
+2024-01-25 17:06:02,082 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('id', 'password')元素输入内容
+2024-01-25 17:06:02,150 INFO [admin] [page_login.py page_click_login_sign_in 23] - [page_login]:执行('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素点击操作
+2024-01-25 17:06:02,152 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素执行点击事件
+2024-01-25 17:06:02,152 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('css selector', '#__next > div > div > main > div > div > div > form > div:nth-child(4) > div > div > div > div > button')元素，默认定位超时时间为：30
+2024-01-25 17:06:02,186 INFO [admin] [base_Page.py base_get_text 42] - [base]:正在获取('xpath', '//*[@id="email_help"]/div')元素文本值
+2024-01-25 17:06:02,186 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="email_help"]/div')元素，默认定位超时时间为：30

@@ -1,0 +1,17 @@
+2024-01-30 11:02:14,038 INFO [admin] [page_invoice.py page_click_invoice_no_tax 68] - [page_invoice]:执行('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[5]/div/div/div/div/div/div/div/span[2]')元素点击操作
+2024-01-30 11:02:14,040 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[5]/div/div/div/div/div/div/div/span[2]')元素执行点击事件
+2024-01-30 11:02:14,040 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[5]/div/div/div/div/div/div/div/span[2]')元素，默认定位超时时间为：30
+2024-01-30 11:02:14,081 INFO [admin] [page_invoice.py page_input_invoice_notes 78] - [page_invoice]：对('xpath', '//*[@id="notes"]')元素 输入备注This is testing操作
+2024-01-30 11:02:14,083 INFO [admin] [base_Page.py base_input 38] - [base]:正在获取：('xpath', '//*[@id="notes"]')元素
+2024-01-30 11:02:14,083 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="notes"]')元素，默认定位超时时间为：30
+2024-01-30 11:02:14,089 INFO [admin] [base_Page.py base_input 41] - [base]:正在对：('xpath', '//*[@id="notes"]')元素执行清空操作
+2024-01-30 11:02:14,100 INFO [admin] [base_Page.py base_input 44] - [base]:正在给('xpath', '//*[@id="notes"]')元素输入内容
+2024-01-30 11:02:14,142 INFO [admin] [page_invoice.py page_click_invoice_crypto 83] - [page_invoice]；执行('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素点击操作
+2024-01-30 11:02:14,142 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素执行点击事件
+2024-01-30 11:02:14,142 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素，默认定位超时时间为：30
+2024-01-30 11:02:14,195 INFO [admin] [page_invoice.py page_click_invoice_currency 93] - [page_invoice]：执行('css selector', '#currency')元素点击操作
+2024-01-30 11:02:14,195 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('css selector', '#currency')元素执行点击事件
+2024-01-30 11:02:14,195 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('css selector', '#currency')元素，默认定位超时时间为：30
+2024-01-30 11:02:14,230 INFO [admin] [page_invoice.py page_click_invoice_currency_usdc 98] - [page_invoice]：执行('xpath', '//div[@title="USDC(ERC20)"]')元素点击操作
+2024-01-30 11:02:14,231 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//div[@title="USDC(ERC20)"]')元素执行点击事件
+2024-01-30 11:02:14,231 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//div[@title="USDC(ERC20)"]')元素，默认定位超时时间为：30

@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Jan 31 11:51:05 CST 2024","Wed Jan 31 11:51:05 CST 2024","29","","test_03_home","TestHome","","","test002_home_add_bank_account",""
+"passed","Wed Jan 31 11:50:56 CST 2024","Wed Jan 31 11:50:56 CST 2024","21","","test_03_home","TestHome","","","test001_home_new_invoice",""
+"passed","Wed Jan 31 11:51:13 CST 2024","Wed Jan 31 11:51:13 CST 2024","22","","test_03_home","TestHome","","","test003_home_add_contact",""

@@ -1,0 +1,6 @@
+2024-01-29 14:58:33,015 INFO [admin] [page_invoice.py page_click_invoice_bank_account 93] - [page_invoice]：执行('xpath', '//*[@id="bankAccountId"]')元素点击操作
+2024-01-29 14:58:33,016 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="bankAccountId"]')元素执行点击事件
+2024-01-29 14:58:33,016 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="bankAccountId"]')元素，默认定位超时时间为：30
+2024-01-29 14:58:33,052 INFO [admin] [page_invoice.py page_click_invoice_bank_one 98] - [page_invoice]：执行('xpath', '/html/body/div[5]/div/div/div[2]/div/div/div/div[1]/div')元素点击操作
+2024-01-29 14:58:33,052 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '/html/body/div[5]/div/div/div[2]/div/div/div/div[1]/div')元素执行点击事件
+2024-01-29 14:58:33,054 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div[5]/div/div/div[2]/div/div/div/div[1]/div')元素，默认定位超时时间为：30

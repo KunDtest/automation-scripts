@@ -1,0 +1,13 @@
+2024-01-30 11:05:51,311 INFO [admin] [base_Page.py base_input 45] - [base]:正在给('xpath', '//*[@id="notes"]')元素输入内容
+2024-01-30 11:05:51,354 INFO [admin] [page_invoice.py page_click_invoice_crypto 83] - [page_invoice]；执行('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素点击操作
+2024-01-30 11:05:51,354 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素执行点击事件
+2024-01-30 11:05:51,354 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素，默认定位超时时间为：30
+2024-01-30 11:05:51,403 INFO [admin] [page_invoice.py page_click_invoice_currency 93] - [page_invoice]：执行('css selector', '#currency')元素点击操作
+2024-01-30 11:05:51,404 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('css selector', '#currency')元素执行点击事件
+2024-01-30 11:05:51,404 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('css selector', '#currency')元素，默认定位超时时间为：30
+2024-01-30 11:05:51,437 INFO [admin] [page_invoice.py page_click_invoice_currency_usdc 98] - [page_invoice]：执行('xpath', '//div[@title="USDC(ERC20)"]')元素点击操作
+2024-01-30 11:05:51,437 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//div[@title="USDC(ERC20)"]')元素执行点击事件
+2024-01-30 11:05:51,437 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//div[@title="USDC(ERC20)"]')元素，默认定位超时时间为：30
+2024-01-30 11:05:51,471 INFO [admin] [page_invoice.py page_click_invoice_pay_fee 128] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素点击操作
+2024-01-30 11:05:51,471 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素执行点击事件
+2024-01-30 11:05:51,472 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素，默认定位超时时间为：30

@@ -1,0 +1,10 @@
+- - email: 706952306@qq.com
+    password: 'DK3492947989dk#'
+  - expectRes: The email you entered is already registered
+- - email: 706952306@qq.com
+    password: ''
+  - expectRes: the password must be 8-20 characters, contains Uppercase, number, lowercase and special characters,The email or passowrd you entered incorrect
+- - email: ''
+    password: 'DK3492947989dk#'
+  - expectRes: The email format you entered is incorrect
+

@@ -1,0 +1,18 @@
+2024-01-29 15:39:13,030 INFO [admin] [page_invoice.py page_click_invoice_create_email 136] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素点击操作
+2024-01-29 15:39:13,031 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素执行点击事件
+2024-01-29 15:39:13,031 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[2]')元素，默认定位超时时间为：30
+2024-01-29 15:39:13,104 INFO [admin] [page_invoice.py page_input_invoice_title 141] - [page_invoice]：对('xpath', '//*[@id="sub"]')元素 输入备注创建invoice_fiat_bankone_merchant操作
+2024-01-29 15:39:13,106 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="sub"]')元素
+2024-01-29 15:39:13,106 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="sub"]')元素，默认定位超时时间为：30
+2024-01-29 15:39:13,118 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="sub"]')元素执行清空操作
+2024-01-29 15:39:13,133 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="sub"]')元素输入内容
+2024-01-29 15:39:13,272 INFO [admin] [page_invoice.py page_input_invoice_body 146] - [page_invoice]：对('xpath', '//*[@id="msg"]')元素 输入备注测试invoicec创建操作
+2024-01-29 15:39:13,272 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="msg"]')元素
+2024-01-29 15:39:13,272 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="msg"]')元素，默认定位超时时间为：30
+2024-01-29 15:39:13,281 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="msg"]')元素执行清空操作
+2024-01-29 15:39:13,295 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="msg"]')元素输入内容
+2024-01-29 15:39:13,365 INFO [admin] [page_invoice.py page_click_invoice_send 156] - [page_invoice]：执行('xpath', '//div/div[2]/div/div[2]/div[2]/button[2]/span')元素点击操作
+2024-01-29 15:39:13,365 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//div/div[2]/div/div[2]/div[2]/button[2]/span')元素执行点击事件
+2024-01-29 15:39:13,365 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//div/div[2]/div/div[2]/div[2]/button[2]/span')元素，默认定位超时时间为：30
+2024-01-29 15:39:13,427 INFO [admin] [base_Page.py base_get_text 42] - [base]:正在获取('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[3]')元素文本值
+2024-01-29 15:39:13,427 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[3]')元素，默认定位超时时间为：30

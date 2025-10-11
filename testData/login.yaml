@@ -1,0 +1,30 @@
+- - email: 706952306@qq.com
+    password: 'DK3492947989dk#'
+    emailVerifyKey: ''
+  - expectRes: OK
+
+- - email: 706952306@qq.com
+    password: 'DK3492947989dk'
+    emailVerifyKey: ''
+  - expectRes: The email or passowrd you entered incorrect
+
+- - email: 706952306@qq.com
+    password: 'DK3492947989#'
+    emailVerifyKey: ''
+  - expectRes: The email or passowrd you entered incorrect
+
+- - email: 706952306@qq.com
+    password: 'dk3492947989dk#'
+    emailVerifyKey: ''
+  - expectRes: The email or passowrd you entered incorrect
+
+- - email: 706952306@qq.com
+    password: ''
+    emailVerifyKey: ''
+  - expectRes: The email or passowrd you entered incorrect
+
+- - email: ''
+    password: 'DK3492947989dk#'
+    emailVerifyKey: ''
+  - expectRes: The email or passowrd you entered incorrect
+

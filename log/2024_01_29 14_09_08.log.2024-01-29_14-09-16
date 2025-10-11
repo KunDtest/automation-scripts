@@ -1,0 +1,6 @@
+2024-01-29 14:09:16,018 INFO [admin] [page_invoice.py page_click_invoice_crypto 68] - [page_invoice]；执行('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素点击操作
+2024-01-29 14:09:16,019 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素执行点击事件
+2024-01-29 14:09:16,019 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="settlementMethod"]/label[1]/span[2]')元素，默认定位超时时间为：30
+2024-01-29 14:09:16,065 INFO [admin] [page_invoice.py page_click_invoice_currency 78] - [page_invoice]：执行('css selector', '#currency')元素点击操作
+2024-01-29 14:09:16,067 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('css selector', '#currency')元素执行点击事件
+2024-01-29 14:09:16,067 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('css selector', '#currency')元素，默认定位超时时间为：30

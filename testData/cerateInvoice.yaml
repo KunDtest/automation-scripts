@@ -1,0 +1,39 @@
+- - referenceNo: "123123"
+    toContactId: 152615
+    settlementMethod: 2
+    currency: 3
+    bankAccountId: 17
+    issueDate: 1702008000
+    dueDate: 1702396799
+    notes: "1234567890"
+    status: 3
+    sub: "C-F账单账单部分支付超期"
+    msg: "测试C-F账单超期"
+    items:
+      - id: 1
+        description: "测试C-F账单部分支付超期"
+        quantity: 1
+        price: 100000
+        gst: 1
+        createdAt: 1702027990
+  - expectRes: OK
+
+
+- - referenceNo: "123123"
+    toContactId: 152615
+    settlementMethod: 1
+    currency: 3
+    issueDate: 1702008000
+    dueDate: 1702396799
+    notes: "1234567890"
+    status: 3
+    sub: "C-C账单账单部分支付超期"
+    msg: "测试C-C账单超期"
+    items:
+      - id: 1
+        description: "测试C-C账单部分支付超期"
+        quantity: 1
+        price: 100000
+        gst: 1
+        createdAt: 1702027990
+  - expectRes: OK

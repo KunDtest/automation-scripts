@@ -1,0 +1,2 @@
+2024-01-29 16:39:12,854 INFO [admin] [base_Page.py base_get_text 42] - [base]:正在获取('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[3]')元素文本值
+2024-01-29 16:39:12,858 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[3]')元素，默认定位超时时间为：30

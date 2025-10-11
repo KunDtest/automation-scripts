@@ -1,0 +1,3 @@
+2024-01-26 15:09:58,013 INFO [admin] [page_register.py page_click_register_create 64] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素点击操作
+2024-01-26 15:09:58,014 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素执行点击事件
+2024-01-26 15:09:58,014 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素，默认定位超时时间为：30

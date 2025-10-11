@@ -1,0 +1,22 @@
+2024-01-29 15:11:40,667 INFO [admin] [page_invoice.py page_click_invoice_select_contact 28] - [page_invoice]：执行('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr[11]/td[3]')元素点击操作
+2024-01-29 15:11:40,673 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr[11]/td[3]')元素执行点击事件
+2024-01-29 15:11:40,674 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div[2]/div/div/div/div/div/table/tbody/tr[11]/td[3]')元素，默认定位超时时间为：30
+2024-01-29 15:11:40,723 INFO [admin] [page_invoice.py page_input_invoice_reference 33] - [page_invoice]:对('xpath', '/html/body/div[1]/div/div/main/div/div[2]/div/form/div[1]/div[3]/div/div[2]/div/div/input')元素 输入reference10006操作
+2024-01-29 15:11:40,724 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '/html/body/div[1]/div/div/main/div/div[2]/div/form/div[1]/div[3]/div/div[2]/div/div/input')元素
+2024-01-29 15:11:40,724 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div[1]/div/div/main/div/div[2]/div/form/div[1]/div[3]/div/div[2]/div/div/input')元素，默认定位超时时间为：30
+2024-01-29 15:11:40,733 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '/html/body/div[1]/div/div/main/div/div[2]/div/form/div[1]/div[3]/div/div[2]/div/div/input')元素执行清空操作
+2024-01-29 15:11:40,748 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '/html/body/div[1]/div/div/main/div/div[2]/div/form/div[1]/div[3]/div/div[2]/div/div/input')元素输入内容
+2024-01-29 15:11:40,782 INFO [admin] [page_invoice.py page_input_invoice_item_description 38] - [page_invoice]:对('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[2]/div/div/div/span/div/div/span/input')元素 输入商品描述测试自动化操作
+2024-01-29 15:11:40,783 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[2]/div/div/div/span/div/div/span/input')元素
+2024-01-29 15:11:40,783 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[2]/div/div/div/span/div/div/span/input')元素，默认定位超时时间为：30
+2024-01-29 15:11:40,792 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[2]/div/div/div/span/div/div/span/input')元素执行清空操作
+2024-01-29 15:11:40,807 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[2]/div/div/div/span/div/div/span/input')元素输入内容
+2024-01-29 15:11:40,911 INFO [admin] [page_invoice.py page_input_invoice_quantity 43] - [page_invoice]:对('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素 输入商品数量5操作
+2024-01-29 15:11:40,912 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素
+2024-01-29 15:11:40,912 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素，默认定位超时时间为：30
+2024-01-29 15:11:40,922 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素执行清空操作
+2024-01-29 15:11:40,952 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[3]/div/div/div/span/div/div/div/div[2]/input')元素输入内容
+2024-01-29 15:11:40,992 INFO [admin] [page_invoice.py page_input_invoice_price 48] - [page_invoice]:对('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[4]/div/div/div/span/div/div/div/div/div[2]/input')元素 输入商品单价240操作
+2024-01-29 15:11:40,993 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[4]/div/div/div/span/div/div/div/div/div[2]/input')元素
+2024-01-29 15:11:40,993 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[4]/div/div/div/span/div/div/div/div/div[2]/input')元素，默认定位超时时间为：30
+2024-01-29 15:11:40,999 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="items"]/div/div[2]/table/tbody/tr[2]/td[4]/div/div/div/span/div/div/div/div/div[2]/input')元素执行清空操作

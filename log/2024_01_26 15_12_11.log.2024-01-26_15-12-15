@@ -1,0 +1,11 @@
+2024-01-26 15:12:15,004 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="confirmPassword"]')元素执行清空操作
+2024-01-26 15:12:15,016 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="confirmPassword"]')元素输入内容
+2024-01-26 15:12:15,090 INFO [admin] [page_register.py page_click_register_confirm_pwd_eye 34] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[3]/div/div/div/div/span/span')元素点击操作
+2024-01-26 15:12:15,091 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[3]/div/div/div/div/span/span')元素执行点击事件
+2024-01-26 15:12:15,092 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[3]/div/div/div/div/span/span')元素，默认定位超时时间为：30
+2024-01-26 15:12:15,114 INFO [admin] [page_register.py page_click_register_check_box 39] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素点击操作
+2024-01-26 15:12:15,114 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素执行点击事件
+2024-01-26 15:12:15,114 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素，默认定位超时时间为：30
+2024-01-26 15:12:15,144 INFO [admin] [page_register.py page_click_register_create 64] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素点击操作
+2024-01-26 15:12:15,144 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素执行点击事件
+2024-01-26 15:12:15,144 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素，默认定位超时时间为：30

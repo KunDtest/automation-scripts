@@ -1,0 +1,64 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "test_03_home",
+    "children" : [ {
+      "name" : "TestHome",
+      "children" : [ {
+        "name" : "test001_home_new_invoice",
+        "uid" : "a762347369d6b01b",
+        "parentUid" : "4ec8618571e8365c1a1480a3ef6946ba",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673056503,
+          "stop" : 1706673056524,
+          "duration" : 21
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test002_home_add_bank_account",
+        "uid" : "38faa708f9361eb",
+        "parentUid" : "4ec8618571e8365c1a1480a3ef6946ba",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673065156,
+          "stop" : 1706673065185,
+          "duration" : 29
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test003_home_add_contact",
+        "uid" : "413233f06d97a4f3",
+        "parentUid" : "4ec8618571e8365c1a1480a3ef6946ba",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673073794,
+          "stop" : 1706673073816,
+          "duration" : 22
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "4ec8618571e8365c1a1480a3ef6946ba"
+    } ],
+    "uid" : "4e97b4d31d44f635d8a7b67db862ae31"
+  } ]
+}

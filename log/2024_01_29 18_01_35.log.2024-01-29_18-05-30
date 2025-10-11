@@ -1,0 +1,16 @@
+2024-01-29 18:05:30,220 INFO [admin] [base_Page.py base_get_text 42] - [base]:正在获取('xpath', '/html/body/div/div/div/main/div/div[1]/div/div/div/div/div/span')元素文本值
+2024-01-29 18:05:30,224 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div/div/div/main/div/div[1]/div/div/div/div/div/span')元素，默认定位超时时间为：30
+2024-01-29 18:05:30,247 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="a055d670f71499a2c6a09afc530c2784")>
+2024-01-29 18:05:30,247 INFO [admin] [page_invoice.py page_click_invoice 13] - [page_invoice]:执行('xpath', '//*[@id="__next"]/div/div/header/ul/li[2]/span')元素点击操作
+2024-01-29 18:05:30,248 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/header/ul/li[2]/span')元素执行点击事件
+2024-01-29 18:05:30,248 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/header/ul/li[2]/span')元素，默认定位超时时间为：30
+2024-01-29 18:05:30,272 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="a055d670f71499a2c6a09afc530c2784")>
+2024-01-29 18:05:30,272 INFO [admin] [page_invoice.py page_input_invoice_noto 18] - [page_invoice]:对('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/input')元素 输入reference 操作
+2024-01-29 18:05:30,272 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/input')元素
+2024-01-29 18:05:30,272 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/input')元素，默认定位超时时间为：30
+2024-01-29 18:05:30,472 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/input')元素执行清空操作
+2024-01-29 18:05:30,483 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/input')元素输入内容
+2024-01-29 18:05:30,514 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="a055d670f71499a2c6a09afc530c2784")>
+2024-01-29 18:05:30,514 INFO [admin] [page_invoice.py page_click_invoice_search 23] - [page_invoice]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/span/button')元素点击操作
+2024-01-29 18:05:30,514 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/span/button')元素执行点击事件
+2024-01-29 18:05:30,514 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/span/span/span/button')元素，默认定位超时时间为：30

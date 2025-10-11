@@ -1,0 +1,14 @@
+{
+  "login_email_pwd_not_rule_001":{"email":"706952306@q.com","pwd":"DK3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_002":{"email":"706952306@163.com","pwd":"DK3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_003":{"email":"706952306@126.com","pwd":"DK3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_004":{"email":"706952306@gmail.com","pwd":"DK3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_005":{"email":" ","pwd":"DK3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_006":{"email":"706952306@qq.com","pwd":"DK3492947989dk","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_007":{"email":"706952306@qq.com","pwd":"DK3492947989#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_008":{"email":"706952306@qq.com","pwd":"3492947989dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_009":{"email":"706952306@qq.com","pwd":"DK3492947989","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_0010":{"email":"706952306@qq.com","pwd":"3492947989#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_0011":{"email":"706952306@qq.com","pwd":"3492947989dk","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_0012":{"email":"706952306@qq.com","pwd":"DK34dk#","expectRes":"The email or passowrd you entered incorrect"},
+  "login_email_pwd_not_rule_0013":{"email":"706952306@qq.com","pwd":"DK3492947989dk#￥%……*！~","expectRes":"The email or passowrd you entered incorrect"}

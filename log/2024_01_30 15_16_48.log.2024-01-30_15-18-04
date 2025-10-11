@@ -1,0 +1,2 @@
+2024-01-30 15:18:04,291 INFO [admin] [base_Page.py base_get_text 50] - [base]:正在获取('xpath', '/html/body/div[2]/div/div/div/div/span[2]')元素文本值
+2024-01-30 15:18:04,295 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div[2]/div/div/div/div/span[2]')元素，默认定位超时时间为：30

@@ -1,0 +1,6 @@
+2024-01-26 14:45:36,000 INFO [admin] [page_register.py page_click_register_check_box 39] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素点击操作
+2024-01-26 14:45:36,001 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素执行点击事件
+2024-01-26 14:45:36,001 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[4]/div/div/div/div/label/span[1]')元素，默认定位超时时间为：30
+2024-01-26 14:45:36,028 INFO [admin] [page_register.py page_click_register_create 64] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素点击操作
+2024-01-26 14:45:36,029 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素执行点击事件
+2024-01-26 14:45:36,029 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div/form/div[5]/div/div/div')元素，默认定位超时时间为：30

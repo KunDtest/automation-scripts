@@ -1,0 +1,5 @@
+2024-01-26 15:18:36,960 INFO [admin] [page_register.py page_input_register_pwd 19] - [page_register]:对('xpath', '//*[@id="password"]')元素 输入密码DK3492947989dk#操作
+2024-01-26 15:18:36,964 INFO [admin] [base_Page.py base_input 30] - [base]:正在获取：('xpath', '//*[@id="password"]')元素
+2024-01-26 15:18:36,964 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="password"]')元素，默认定位超时时间为：30
+2024-01-26 15:18:36,977 INFO [admin] [base_Page.py base_input 33] - [base]:正在对：('xpath', '//*[@id="password"]')元素执行清空操作
+2024-01-26 15:18:36,991 INFO [admin] [base_Page.py base_input 36] - [base]:正在给('xpath', '//*[@id="password"]')元素输入内容

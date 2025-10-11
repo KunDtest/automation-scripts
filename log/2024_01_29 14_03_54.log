@@ -1,0 +1,6 @@
+2024-01-29 14:04:03,678 INFO [admin] [page_invoice.py page_click_invoice_currency_usdc 83] - [page_invoice]：执行('xpath', '//div[@title="USDC(ERC20)"]')元素点击操作
+2024-01-29 14:04:03,683 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//div[@title="USDC(ERC20)"]')元素执行点击事件
+2024-01-29 14:04:03,684 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//div[@title="USDC(ERC20)"]')元素，默认定位超时时间为：30
+2024-01-29 14:04:03,722 INFO [admin] [page_invoice.py page_click_invoice_create_email 136] - [page_invoice]：执行('xpath', '')元素点击操作
+2024-01-29 14:04:03,722 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '')元素执行点击事件
+2024-01-29 14:04:03,723 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '')元素，默认定位超时时间为：30

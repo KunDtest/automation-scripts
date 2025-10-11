@@ -1,0 +1,64 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "DESKTOP-41L5D7K",
+    "children" : [ {
+      "name" : "3296-MainThread",
+      "children" : [ {
+        "name" : "test001_home_new_invoice",
+        "uid" : "a762347369d6b01b",
+        "parentUid" : "99dd9dad7cb3862c28246c34134f4b75",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673056503,
+          "stop" : 1706673056524,
+          "duration" : 21
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test003_home_add_contact",
+        "uid" : "413233f06d97a4f3",
+        "parentUid" : "99dd9dad7cb3862c28246c34134f4b75",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673073794,
+          "stop" : 1706673073816,
+          "duration" : 22
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      }, {
+        "name" : "test002_home_add_bank_account",
+        "uid" : "38faa708f9361eb",
+        "parentUid" : "99dd9dad7cb3862c28246c34134f4b75",
+        "status" : "passed",
+        "time" : {
+          "start" : 1706673065156,
+          "stop" : 1706673065185,
+          "duration" : 29
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "99dd9dad7cb3862c28246c34134f4b75"
+    } ],
+    "uid" : "076b6ff5df79230da31a8cf61fcef9ca"
+  } ]
+}

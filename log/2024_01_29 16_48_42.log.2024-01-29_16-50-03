@@ -1,0 +1,8 @@
+2024-01-29 16:50:03,913 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="90c7e50b73eb3eac6a71a8023f2c8ba1")>
+2024-01-29 16:50:03,917 INFO [admin] [page_invoice.py page_click_invoice_revoke 169] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[12]/div/div[2]/span')元素点击操作
+2024-01-29 16:50:03,918 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[12]/div/div[2]/span')元素执行点击事件
+2024-01-29 16:50:03,918 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/div/div/div/div[2]/table/tbody/tr[2]/td[12]/div/div[2]/span')元素，默认定位超时时间为：30
+2024-01-29 16:50:03,952 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="90c7e50b73eb3eac6a71a8023f2c8ba1")>
+2024-01-29 16:50:03,952 INFO [admin] [page_invoice.py page_click_invoice_revoke_ok 174] - [page_invoice]：执行('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div/div[2]/button[2]/span')元素点击操作
+2024-01-29 16:50:03,952 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div/div[2]/button[2]/span')元素执行点击事件
+2024-01-29 16:50:03,952 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div/div[2]/button[2]/span')元素，默认定位超时时间为：30

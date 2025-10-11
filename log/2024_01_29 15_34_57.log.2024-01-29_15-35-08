@@ -1,0 +1,3 @@
+2024-01-29 15:35:08,285 INFO [admin] [page_invoice.py page_click_invoice_pay_fee 113] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素点击操作
+2024-01-29 15:35:08,287 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素执行点击事件
+2024-01-29 15:35:08,287 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[2]/div/form/div[3]/div[1]/div[2]/div[3]/div/div[2]/div/div/div/div/span[2]')元素，默认定位超时时间为：30

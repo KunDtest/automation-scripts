@@ -1,0 +1,4 @@
+2024-01-29 16:25:53,278 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="2634751c99d21e94fb38e2ed8917f980")>
+2024-01-29 16:25:53,282 INFO [admin] [page_invoice.py page_click_invoice_back 174] - [page_invoice]：执行('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[1]')元素点击操作
+2024-01-29 16:25:53,283 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[1]')元素执行点击事件
+2024-01-29 16:25:53,283 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/div/div[1]/button[1]')元素，默认定位超时时间为：30

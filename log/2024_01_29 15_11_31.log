@@ -1,0 +1,3 @@
+2024-01-29 15:11:42,241 INFO [admin] [page_invoice.py page_click_invoice_bank_one 98] - [page_invoice]：执行('link text', 'test1')元素点击操作
+2024-01-29 15:11:42,245 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('link text', 'test1')元素执行点击事件
+2024-01-29 15:11:42,245 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('link text', 'test1')元素，默认定位超时时间为：30

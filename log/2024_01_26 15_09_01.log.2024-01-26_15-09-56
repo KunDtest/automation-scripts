@@ -1,0 +1,6 @@
+2024-01-26 15:09:56,216 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="c51f96a15ced11e762aa581ad5214fe8")>
+2024-01-26 15:09:56,219 INFO [admin] [base_Page.py __init__ 12] - [base]:正在获取初始化driver对象:<selenium.webdriver.chrome.webdriver.WebDriver (session="c51f96a15ced11e762aa581ad5214fe8")>
+2024-01-26 15:09:56,219 INFO [admin] [page_register.py page_register_send_email_success 194] - [page_login]:正在执行注册操作，邮箱：706952306@qq.com，密码：DK3492947989dk#，二次密码：DK3492947989dk#，预期结果：The email you entered is already registered
+2024-01-26 15:09:56,219 INFO [admin] [page_register.py page_click_register 9] - [page_register]:执行('xpath', '//*[@id="__next"]/div/div/main/h5/a')元素点击操作
+2024-01-26 15:09:56,220 INFO [admin] [base_Page.py base_click 25] - [base]:正在对：('xpath', '//*[@id="__next"]/div/div/main/h5/a')元素执行点击事件
+2024-01-26 15:09:56,220 INFO [admin] [base_Page.py base_find 17] - [base]:正在定位：('xpath', '//*[@id="__next"]/div/div/main/h5/a')元素，默认定位超时时间为：30
